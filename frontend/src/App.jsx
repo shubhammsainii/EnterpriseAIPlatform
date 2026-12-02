@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import "./App.css";
 // This is the main App component for the frontend of the Enterprise AI platform.
 const API = "http://127.0.0.1:8000";
-
+// change this to your backend URL if differentcanges
 export default function App() {
   const fileInput = useRef(null);
 
