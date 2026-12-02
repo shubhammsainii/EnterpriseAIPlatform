@@ -674,7 +674,7 @@
   .status-label {
     display: none;
   }
-
+/* this is panel class css */
   .panels {
     padding: 8px;
     gap: 8px;
